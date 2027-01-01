@@ -1,5 +1,7 @@
 # control-plane-lab
 
+[![CI](https://github.com/mueezahmed455/control-plane-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/control-plane-lab/actions/workflows/ci.yml)
+
 Zero-dependency, pure TypeScript deterministic engines for Node.js 24+ (native erasable syntax — no `enum`, `namespace`, or parameter properties).
 
 ## Scope
