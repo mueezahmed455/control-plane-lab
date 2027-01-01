@@ -1,0 +1,20 @@
+{
+  "name": "control-plane-lab",
+  "version": "0.1.0",
+  "description": "Zero-dependency deterministic engines for agent policy gating, cosine retrieval, defensive input screening, and integer-tick order-book matching.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    "./policy": "./src/policy.ts",
+    "./retrieval": "./src/retrieval.ts",
+    "./guard": "./src/guard.ts",
+    "./matcher": "./src/matcher.ts"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.ts"
+  }
+}
